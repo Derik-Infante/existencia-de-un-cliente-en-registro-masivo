@@ -1,0 +1,14 @@
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 3\bin\Debug\net9.0\PT 3.exe
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 3\bin\Debug\net9.0\PT 3.deps.json
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 3\bin\Debug\net9.0\PT 3.runtimeconfig.json
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 3\bin\Debug\net9.0\PT 3.dll
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 3\bin\Debug\net9.0\PT 3.pdb
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 3\obj\Debug\net9.0\PT 3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 3\obj\Debug\net9.0\PT 3.AssemblyInfoInputs.cache
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 3\obj\Debug\net9.0\PT 3.AssemblyInfo.cs
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 3\obj\Debug\net9.0\PT 3.csproj.CoreCompileInputs.cache
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 3\obj\Debug\net9.0\PT 3.dll
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 3\obj\Debug\net9.0\refint\PT 3.dll
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 3\obj\Debug\net9.0\PT 3.pdb
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 3\obj\Debug\net9.0\PT 3.genruntimeconfig.cache
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\PT 3\obj\Debug\net9.0\ref\PT 3.dll
